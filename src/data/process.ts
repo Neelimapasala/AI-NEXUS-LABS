@@ -1,0 +1,15 @@
+export const process = [
+  { title: "Free Consultation", description: "We understand your goals, timeline, and technical comfort level." },
+  { title: "Requirement Analysis", description: "We scope the problem and define measurable success criteria." },
+  { title: "Topic Finalization", description: "We lock a project topic aligned with current research and industry relevance." },
+  { title: "Dataset Selection", description: "We source, clean, and validate the right data for the problem." },
+  { title: "Architecture Design", description: "We design the model and system architecture from first principles." },
+  { title: "Model Development", description: "We build the core ML/DL pipeline with clean, original code." },
+  { title: "Training", description: "We train with proper experiment tracking and hyperparameter tuning." },
+  { title: "Evaluation", description: "We benchmark against metrics that actually matter for the use case." },
+  { title: "Deployment", description: "We ship it as a working, accessible application." },
+  { title: "Documentation", description: "We write the report, architecture diagrams, and technical documentation." },
+  { title: "PPT", description: "We prepare a presentation deck built for a panel review." },
+  { title: "Viva Preparation", description: "We run mock reviews so you can defend every design decision." },
+  { title: "Delivery", description: "We hand over code, docs, deployment, and a GitHub repository." },
+];
