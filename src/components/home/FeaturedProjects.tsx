@@ -20,7 +20,7 @@ export function FeaturedProjects() {
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {featured.map((project, i) => (
             <Reveal key={project.title} delay={(i % 3) * 0.08}>
-              <GlassCard className="group flex h-full flex-col">
+              <GlassCard className="ai-card group flex h-full flex-col">
                 <div className="flex items-start justify-between">
                   <span className="rounded-full bg-royal/20 px-3 py-1 text-xs font-semibold text-electric">
                     {project.domain}
