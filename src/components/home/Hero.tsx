@@ -13,7 +13,7 @@ deploy(model, target="prod")`;
 
 export function Hero() {
   return (
-    <section className="relative flex min-h-screen items-center overflow-hidden pt-24">
+    <section className="ai-spotlight relative flex min-h-screen items-center overflow-hidden pt-24">
       {/* Gradient mesh background */}
       <div className="pointer-events-none absolute inset-0 -z-20 bg-navy">
         <div className="absolute -top-40 left-1/4 h-[32rem] w-[32rem] animate-drift rounded-full bg-royal/30 blur-[140px]" />
@@ -112,13 +112,13 @@ export function Hero() {
             className="glass absolute -bottom-8 -right-2 w-56 rounded-2xl p-5 shadow-2xl"
           >
             <p className="text-xs font-semibold uppercase tracking-wider text-ink-faint">
-              Model Accuracy
+              Illustrative system
             </p>
-            <p className="mt-2 text-3xl font-bold text-gradient-gold">97.4%</p>
+            <p className="mt-2 text-3xl font-bold text-gradient-gold">AI Workflow</p>
             <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-white/10">
               <motion.div
                 initial={{ width: 0 }}
-                animate={{ width: "97%" }}
+                animate={{ width: "82%" }}
                 transition={{ duration: 1.2, delay: 0.8 }}
                 className="h-full rounded-full bg-gradient-to-r from-royal to-gold"
               />
@@ -129,11 +129,11 @@ export function Hero() {
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.7 }}
-            className="glass absolute -top-10 -left-6 flex items-center gap-2 rounded-full px-4 py-2 shadow-2xl"
+            className="ai-float glass absolute -top-10 -left-6 flex items-center gap-2 rounded-full px-4 py-2 shadow-2xl"
           >
             <span className="h-2 w-2 animate-pulse-slow rounded-full bg-gold" />
             <span className="text-xs font-medium text-white">
-              Deployed to production
+              AI project showcase
             </span>
           </motion.div>
         </div>
